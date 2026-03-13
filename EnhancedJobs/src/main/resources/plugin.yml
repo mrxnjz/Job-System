@@ -1,0 +1,24 @@
+name: EnhancedJobs
+version: 1.0.0
+main: com.enhancedjobs.EnhancedJobsPlugin
+api-version: 1.20
+authors: [ EnhancedJobs ]
+description: Enhanced Job System with quests, levels, and perks.
+
+commands:
+  jobquests:
+    description: Open the Job Quests GUI
+    usage: /jobquests
+    aliases: [ jq ]
+  ejadmin:
+    description: Admin commands for EnhancedJobs
+    usage: /ejadmin <givegold|setlevel|reload> [args...]
+    permission: enhancedjobs.admin
+
+permissions:
+  enhancedjobs.use:
+    description: Allows use of the job system
+    default: true
+  enhancedjobs.admin:
+    description: Allows admin commands
+    default: op

@@ -1,0 +1,28 @@
+# EnhancedJobs Configuration
+quest-xp-reward: 200
+free-quests-per-day: 1
+first-quest-purchase-cost: 30
+quest-reset-hours: 24
+
+# XP required for each level (level 1 through 10)
+xp-per-level:
+  1: 200
+  2: 400
+  3: 600
+  4: 800
+  5: 1000
+  6: 1200
+  7: 1400
+  8: 1600
+  9: 1800
+  10: 2000
+
+# Messages
+messages:
+  prefix: "&8[&6EnhancedJobs&8] &r"
+  quest-complete: "&a✔ Quest Complete&7: &f{quest} &a+{xp} XP!"
+  level-up: "&6⬆ &f{job} &6Level Up! &eNow Level &f{level}&e!"
+  perk-unlocked: "&b✨ Perk Unlocked for {job} Level {level}!"
+  free-quest-claimed: "&a✔ Free daily quest assigned!"
+  quest-purchased: "&a✔ Quest purchased for &6{cost} gold&a!"
+  no-gold: "&c✖ Not enough gold! Need &6{cost} gold&c."
